@@ -6,7 +6,7 @@ The Umbraco docs are good as far as they go but I found it really didn't make a 
 
 So this is my attempt at explaining how to create a new PP for Ucomm using Wcv as an example.
 
-# Setup
+# Umbraco versions
 I am using Umbraco v13.7.2 for my site which requires Umbraco Commerce v13.2.0 at the time of writing.
 
 ## Requirements
